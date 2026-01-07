@@ -305,3 +305,22 @@ export const keyConceptsSummary = {
     "لوحة التحكم: تتحكم في شيئين - الكمية (mA) والجودة (kVp) للأشعة السينية للحصول على صور مثالية."
   ]
 };
+
+export const learningOutcomes = {
+  english: [
+    "Understand how X-ray tubes work and produce X-rays",
+    "Know why focal spot size affects image quality",
+    "Recognize the anode heel effect and its causes",
+    "Understand the X-ray power supply system components",
+    "Know the advantages of modern high-frequency generators",
+    "Control radiation quantity and quality for optimal imaging"
+  ],
+  arabic: [
+    "فهم كيفية عمل أنابيب الأشعة السينية وإنتاج الأشعة السينية",
+    "معرفة لماذا يؤثر حجم البقعة البؤرية على جودة الصورة",
+    "التعرف على تأثير كعب الأنود وأسبابه",
+    "فهم مكونات نظام إمداد الطاقة للأشعة السينية",
+    "معرفة مزايا مولدات التردد العالي الحديثة",
+    "التحكم في كمية وجودة الإشعاع للحصول على صور مثالية"
+  ]
+};
